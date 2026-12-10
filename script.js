@@ -72,7 +72,7 @@ function syncWgMusicUi(){const audio=getWgAudioEl(),btn=document.getElementById(
 function startWgMusic(){
   const audio=getWgAudioEl();
   if(!audio)return;
-  // Each time the Quiz feature is opened, Binns has a 1-in-100 chance.
+  // Each time the Quiz feature is opened, Binns has a 1-in-100000 chance.
   const track=Math.floor(Math.random()*14)===0?WG_BINNS_TRACK:WG_MAIN_THEME;
   audio.pause();
   audio.src=track;
